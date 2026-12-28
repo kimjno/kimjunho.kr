@@ -3,7 +3,7 @@ import { SITE } from "./consts";
 export const SOCIALS = [
   {
     name: "GitHub",
-    href: "https://github.com/gongpyung",
+    href: "https://github.com/kimjno",
     linkTitle: `${SITE.title} on GitHub`,
     icon: "github",
     active: true,

@@ -46,7 +46,7 @@ export const SITE: Site = {
   editPost: {
     enabled: true,
     text: "Edit on GitHub",
-    url: "https://github.com/gongpyung/kimjunho.kr/edit/main/",
+    url: "https://github.com/kimjno/kimjunho.kr/edit/main/",
   },
   dynamicOgImage: true,
   lang: "en",
@@ -71,7 +71,7 @@ export const NAV_LINKS: SocialLink[] = [
 // Social media links
 export const SOCIAL_LINKS: SocialLink[] = [
   {
-    href: "https://github.com/gongpyung",
+    href: "https://github.com/kimjno",
     label: "GitHub",
   },
   {
